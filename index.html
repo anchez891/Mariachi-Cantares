@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d0d0f">
+  <title>Mariachi Cantares | Serenatas y eventos en San Felipe</title>
+  <meta name="description" content="Mariachi Cantares, agrupación de San Felipe. Serenatas, cumpleaños y celebraciones. Reserva por WhatsApp.">
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Símbolos SVG decorativos reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sombrero" viewBox="0 0 120 50"><path d="M4 38c20-8 30-8 40-10 0-14 6-24 16-24s16 10 16 24c10 2 20 2 40 10-22 10-90 10-112 0z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M44 28c10 4 22 4 32 0" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="guitarron" viewBox="0 0 40 120"><path d="M20 4v62M14 4h12" stroke="currentColor" stroke-width="3" fill="none"/><path d="M20 62c-16 0-20 14-14 24-6 10-2 28 14 28s20-18 14-28c6-10 2-24-14-24z" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="20" cy="88" r="6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="trompeta" viewBox="0 0 120 60"><path d="M6 24h60M6 36h60M66 20l46-14v48L66 40z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><circle cx="34" cy="30" r="10" fill="none" stroke="currentColor" stroke-width="2.5"/></symbol>
+</svg>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top app-nav">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+      <img src="./assets/logo.jpeg" alt="Logotipo de Mariachi Cantares" class="brand-logo">
+      <span class="brand-text">Mariachi Cantares</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" data-view="inicio" href="#inicio">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" data-view="historia" href="#historia">Nuestra historia</a></li>
+        <li class="nav-item"><a class="nav-link" data-view="paquetes" href="#paquetes">Paquetes</a></li>
+        <li class="nav-item"><a class="nav-link" data-view="eventos" href="#eventos">Eventos</a></li>
+        <li class="nav-item"><a class="nav-link" data-view="comentarios" href="#comentarios">Comentarios</a></li>
+        <li class="nav-item ms-lg-2"><a class="btn btn-gold btn-sm" href="#reservar">Reservar</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main id="app">
+
+  <!-- ===== INICIO ===== -->
+  <section class="view" id="inicio">
+    <div class="hero">
+      <div class="container text-center">
+        <img src="./assets/logo.jpeg" alt="Mariachi Cantares" class="hero-logo">
+        <h1 class="display-title">Mariachi Cantares</h1>
+        <p class="lead hero-sub">De San Felipe para cada celebración. Serenatas con tradición, voz y mucho cariño.</p>
+        <div class="d-flex flex-wrap gap-3 justify-content-center">
+          <a href="#reservar" class="btn btn-red btn-lg">Reservar serenata</a>
+          <a href="#paquetes" class="btn btn-outline-gold btn-lg">Ver paquetes</a>
+        </div>
+      </div>
+    </div>
+    <div class="container py-5">
+      <div class="divider"><svg class="ico"><use href="#sombrero"/></svg></div>
+      <h2 class="section-title text-center">Música en vivo</h2>
+      <p class="text-center muted mb-4">Un momento de nuestra agrupación tocando.</p>
+      <div class="video-wrap mx-auto">
+        <video controls playsinline preload="metadata" poster="./assets/video/poster.jfif">
+          <source src="./assets/video/video.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HISTORIA ===== -->
+  <section class="view" id="historia">
+    <div class="container page">
+      <h2 class="section-title">Nuestra historia</h2>
+      <div class="divider"><svg class="ico"><use href="#guitarron"/></svg></div>
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-7 prose">
+          <p>Mariachi Cantares nació en San Felipe el <strong>17 de marzo de 2024</strong>, con una idea sencilla: que la música de mariachi llegara a cada hogar de nuestra tierra con respeto y con el corazón en la mano.</p>
+          <p>Nuestra primera serenata fue el <strong>3 de abril de 2024</strong>. Fue una noche de nervios y de ilusión, y nos dejó una certeza: no hay mejor sonrisa que la de una familia que se asoma a la ventana al escuchar los primeros acordes.</p>
+          <p>Desde entonces, la constancia es nuestra forma de trabajar. Ensayamos, afinamos y cuidamos cada detalle, siempre respetando la tradición del mariachi: el vestuario, el sonido de la vihuela, el guitarrón y las trompetas, y las canciones que han acompañado generaciones.</p>
+          <p>Nos enorgullece llegar a cada celebración, ya sea un cumpleaños, un aniversario, una boda o una sorpresa de amor. Ponemos cariño y dedicación en llenar de sonrisas a las familias, y estamos siempre dispuestos a complacer al público con la canción que pida.</p>
+        </div>
+        <div class="col-lg-5">
+          <div class="stat-card">
+            <div class="stat"><span>17 mar 2024</span>Nacimiento de la agrupación</div>
+            <div class="stat"><span>3 abr 2024</span>Nuestra primera serenata</div>
+            <div class="stat"><span>San Felipe</span>Nuestro punto de partida</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PAQUETES ===== -->
+  <section class="view" id="paquetes">
+    <div class="container page">
+      <h2 class="section-title">Paquetes</h2>
+      <div class="divider"><svg class="ico"><use href="#sombrero"/></svg></div>
+      <p class="muted text-center mb-4">Elige el paquete que mejor se ajuste a tu celebración.</p>
+      <div class="row g-4" id="paquetesGrid"></div>
+
+      <div class="generos">
+        <h3 class="generos-title">La música que vas a escuchar</h3>
+        <p class="muted text-center mb-4">Todos los paquetes incluyen estos géneros. También puedes pedir tu canción favorita.</p>
+        <div class="row g-3" id="generosGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EVENTOS ===== -->
+  <section class="view" id="eventos">
+    <div class="container page">
+      <h2 class="section-title">Eventos</h2>
+      <div class="divider"><svg class="ico"><use href="#guitarron"/></svg></div>
+      <p class="muted text-center mb-4">Llevamos el mariachi a donde se celebre la vida.</p>
+      <div class="row g-4" id="eventosGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== COMENTARIOS ===== -->
+  <section class="view" id="comentarios">
+    <div class="container page">
+      <h2 class="section-title">Comentarios de nuestros clientes</h2>
+      <div class="divider"><svg class="ico"><use href="#trompeta"/></svg></div>
+      <div class="row g-4" id="comentariosGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== RESERVAR ===== -->
+  <section class="view" id="reservar">
+    <div class="container page">
+      <h2 class="section-title">Reservar</h2>
+      <div class="divider"><svg class="ico"><use href="#sombrero"/></svg></div>
+      <p class="muted text-center mb-4">Completa tus datos y te llevamos a WhatsApp con el mensaje listo para enviar.</p>
+      <form id="reservaForm" class="reserva-card mx-auto needs-validation" novalidate>
+        <div class="mb-3">
+          <label for="promo" class="form-label">Promoción</label>
+          <select id="promo" class="form-select" required></select>
+          <div class="invalid-feedback">Elige una promoción.</div>
+        </div>
+        <div class="row g-3 mb-3">
+          <div class="col-sm-6">
+            <label for="fecha" class="form-label">Fecha</label>
+            <input type="date" id="fecha" class="form-control" required>
+            <div class="invalid-feedback">Elige una fecha desde hoy en adelante.</div>
+          </div>
+          <div class="col-sm-6">
+            <label for="hora" class="form-label">Hora</label>
+            <input type="time" id="hora" class="form-control" required>
+            <div class="invalid-feedback">Elige la hora.</div>
+          </div>
+        </div>
+        <div class="mb-3">
+          <label for="nombre" class="form-label">Nombre</label>
+          <input type="text" id="nombre" class="form-control" autocomplete="name" required minlength="2">
+          <div class="invalid-feedback">Escribe tu nombre.</div>
+        </div>
+        <div class="mb-4">
+          <label for="direccion" class="form-label">Dirección</label>
+          <textarea id="direccion" class="form-control" rows="2" required minlength="5" placeholder="Calle, sector, punto de referencia"></textarea>
+          <div class="invalid-feedback">Escribe la dirección donde será la serenata.</div>
+        </div>
+        <button type="submit" class="btn btn-red btn-lg w-100">Reservar por WhatsApp</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- Barra de reserva fija (solo móvil); se oculta en la vista Reservar -->
+<a href="#reservar" class="mobile-cta btn btn-red" id="mobileCta">Reservar serenata</a>
+
+<footer class="site-footer">
+  <div class="container text-center">
+    <img src="./assets/logo.jpeg" alt="" class="footer-logo">
+    <p class="mb-2 brand-text">Mariachi Cantares · San Felipe</p>
+    <div class="social mb-3">
+      <!-- TODO: reemplaza cada # por la URL real de la red social -->
+      <a href="https://www.tiktok.com/@mariachi.cantares6" target="_blank" rel="noopener" aria-label="TikTok">TikTok</a>
+      <a href="https://www.facebook.com/share/1KfcA5oFSE/" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+      <a href="https://www.instagram.com/mariachicantares.1?evlk=bmFsMjdzYXdwcnMw" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+    </div>
+    <small class="muted">© 2026 Mariachi Cantares. Todos los derechos reservados.</small>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
