@@ -29,9 +29,9 @@ const EVENTOS = [
 
 // TODO: reemplaza estos textos de ejemplo por comentarios reales de tus clientes.
 const COMENTARIOS = [
-  { n: "Cliente 1", q: "Le agradecemos por la excelente atención y el gran talento musical.", img: "img/cliente-1.jpg" },
-  { n: "Cliente 2", q: "Excelente servicio y música maravillosa. Recomendado 100%.",       img: "img/cliente-2.jpg" },
-  { n: "Cliente 3", q: "Muy amables y con un sonido hermoso.",                  img: "img/cliente-3.jpg" }
+  { n: "Cliente Adriana", q: "Le agradecemos por la excelente atención y el gran talento musical.", img: "./assets/comentarios/cliente 1.jpeg" },
+  { n: "Cliente 2", q: "Excelente servicio y música maravillosa. Recomendado 100%.",       img: "./assets/comentarios/cliente2.jpeg" },
+  { n: "Cliente 3", q: "Muy amables y con un sonido hermoso.",                  img: "./assets/comentarios/cliente1.jpeg" }
 ];
 
 /* ===== RENDER DE SECCIONES ===== */
